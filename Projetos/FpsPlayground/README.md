@@ -11,13 +11,17 @@
 
 `FpsPlayground` is the studio's independent Godot first-person arena gameplay laboratory for PC Windows, editor first. Football/TPS work lives in `../JogoDaCopa`.
 
+## Which arena rules and movement feel were reviewed?
+
+[Arena rules](docs/mode-contract.md) · [Track 14I baseline](implementation/current-status.md#implemented-baseline) · [Preserved human gates](implementation/current-status.md#preserved-gates) · [Evidence and validation profiles](qa/QA_INDEX.md).
+
 ## Start Here
 
-1. `AGENTS.md`
-2. `implementation/current-status.md`
-3. `08_Coordenacao/README.md`
-4. `docs/documentation-index.md`
-5. `qa/QA_INDEX.md`
+1. [AGENTS.md](AGENTS.md)
+2. [implementation/current-status.md](implementation/current-status.md)
+3. [08_Coordenacao/README.md](08_Coordenacao/README.md)
+4. [docs/documentation-index.md](docs/documentation-index.md)
+5. [qa/QA_INDEX.md](qa/QA_INDEX.md)
 
 ## Run
 

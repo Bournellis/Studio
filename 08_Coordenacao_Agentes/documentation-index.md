@@ -19,7 +19,7 @@ Mapa de consulta. Prioridade, estado técnico e história mantêm suas autoridad
 - [Estado atual](Estado_Atual.md): projeção global.
 - [Fila de sincronização](PortfolioSync_QUEUE.md): atos de atualização.
 - [Painel Fabio](FABIO_DASHBOARD.html): consulta humana derivada.
-- Estados locais: Projetos/<projeto>/implementation/current-status.md.
+- Para consultar um jogo, escolha o assunto no [registro dos seis projetos](../Projetos/README.md#routing). Cada linha abre tanto o guia de produto quanto a seção exata da baseline local.
 
 ## Recuperação e referência condicional
 

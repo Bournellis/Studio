@@ -1,6 +1,10 @@
 # RPG Turnos
 
-`rpg-turnos` is a provisional Godot project for a 2D RPG with turn-based card-and-board battles. It adopts only the Studio Core domains declared in `STUDIO_CORE.md` and remains mechanically independent from RPG Isometrico.
+`rpg-turnos` is a provisional Godot project for a 2D RPG with turn-based card-and-board battles. It adopts only the Studio Core domains declared in [STUDIO_CORE.md](STUDIO_CORE.md) and remains mechanically independent from RPG Isometrico.
+
+## Which parts of exploration and the card battles were verified?
+
+[Design contract](docs/game-design-document.md) · [Track 02 baseline](implementation/current-status.md#preserved-baseline) · [Automated checks and limits of human review](implementation/current-status.md#integrity-validation) · [Product review brief](docs/resume-brief.md).
 
 ## Current Shape
 
@@ -30,4 +34,4 @@
 
 ## Start Here
 
-Read `AGENTS.md`, `STUDIO_CORE.md`, `docs/lore-campaign.md`, `docs/game-design-document.md`, `docs/architecture.md`, and `implementation/current-status.md` before making meaningful changes.
+Read [AGENTS.md](AGENTS.md), [STUDIO_CORE.md](STUDIO_CORE.md), [docs/lore-campaign.md](docs/lore-campaign.md), [docs/game-design-document.md](docs/game-design-document.md), [docs/architecture.md](docs/architecture.md), and [implementation/current-status.md](implementation/current-status.md) before making meaningful changes.

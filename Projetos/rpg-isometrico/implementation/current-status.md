@@ -11,7 +11,7 @@
 
 ## Preservação vigente
 
-Projeto congelado; somente lotes documentais 1 e 2 autorizados. Baselines e gates preservados, sem novo QA; retomada e execução de recomendações anteriores exigem Fabio e a autoridade de portfólio.
+Projeto em pausa. A [autoridade de portfólio](../../../08_Coordenacao_Agentes/Prioridades_Estudio.md) registra o encerramento dos lotes de preservação e as condições de retomada. As evidências e avaliações abaixo pertencem às revisões indicadas.
 
 ## Estado
 

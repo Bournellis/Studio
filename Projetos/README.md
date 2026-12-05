@@ -25,12 +25,14 @@ Stable registry of official projects and entrypoints. Portfolio status and allow
 
 ## Routing
 
-- football/Copa/ball/goals -> `JogoDaCopa/`
-- FPS/arena/hitscan/jump pads -> `FpsPlayground/`
-- roguelike/ship hub/run map/Souls/relics/lanes -> `draxos-roguelike-cardgame/`
-- mobile/browser/Supabase/autobattler/Base/Internal Alpha -> `draxos-mobile/`
-- isometric action campaign -> `rpg-isometrico/`
-- turn-based board/card exploration -> `rpg-turnos/`
+| Assunto | Entrada do projeto | Estado técnico local |
+| --- | --- | --- |
+| Super Campeao, futebol, bola e gols | [JogoDaCopa](JogoDaCopa/README.md) | [Consultar a baseline](JogoDaCopa/implementation/current-status.md#baseline) |
+| Arena FPS, hitscan e jump pads | [FpsPlayground](FpsPlayground/README.md) | [Consultar a baseline](FpsPlayground/implementation/current-status.md#implemented-baseline) |
+| Ship Hub, mapa de run, Souls, relíquias e lanes | [draxos-roguelike-cardgame](draxos-roguelike-cardgame/README.md) | [Consultar a baseline](draxos-roguelike-cardgame/implementation/current-status.md#baseline-preservada) |
+| Arena PvE, Refúgio, browser e Supabase | [draxos-mobile](draxos-mobile/README.md) | [Consultar a baseline](draxos-mobile/implementation/current-status.md#technical-baseline) |
+| Campanha isométrica de ação | [rpg-isometrico](rpg-isometrico/docs/README.md) | [Consultar a baseline](rpg-isometrico/implementation/current-status.md#baseline-preservada) |
+| Exploração por turnos, tabuleiro e cartas | [rpg-turnos](rpg-turnos/README.md) | [Consultar a baseline](rpg-turnos/implementation/current-status.md#preserved-baseline) |
 
 `Draxos` alone does not select a project. Confirm allowed work before opening deep documentation.
 

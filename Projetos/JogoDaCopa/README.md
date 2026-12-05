@@ -4,6 +4,10 @@
 
 It starts from the accepted football prototype extracted from the former `FpsShooter` project. The FPS arena lab now lives in `../FpsPlayground`.
 
+## Qual versão de Super Campeao foi avaliada?
+
+[Regras do modo](docs/mode-contract.md) · [Hotfix Web e regressão registrada](implementation/current-status.md#baseline) · [Pacotes e rollbacks](docs/release-history.md) · [Avaliações de câmera, áudio e apresentação](implementation/current-status.md#gates-e-dívida).
+
 ## Current Content
 
 - Main menu launching `Super Campeao` / `Futebol 1x1`.
@@ -20,7 +24,7 @@ It starts from the accepted football prototype extracted from the former `FpsSho
 
 ## Current State
 
-Technical state lives in `implementation/current-status.md`. Publication history, release roots, attempts and rollbacks live only in `docs/release-history.md`. Work enters through `08_Coordenacao/`.
+Technical state lives in [implementation/current-status.md](implementation/current-status.md). Publication history, release roots, attempts and rollbacks live only in [docs/release-history.md](docs/release-history.md). Work enters through `08_Coordenacao/`.
 
 ## Run
 

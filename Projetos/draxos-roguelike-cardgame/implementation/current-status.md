@@ -11,12 +11,12 @@
 
 ## Preservação vigente
 
-Projeto congelado; somente lotes documentais 1 e 2 autorizados. Baselines e gates preservados, sem novo QA; retomada e execução de recomendações anteriores exigem Fabio e a autoridade de portfólio.
+Projeto em pausa. A [autoridade de portfólio](../../../08_Coordenacao_Agentes/Prioridades_Estudio.md) registra o encerramento dos lotes de preservação e as condições de retomada. As evidências e avaliações abaixo pertencem às revisões indicadas.
 
 ## Portifolio
 
 - estado autorizado: `PAUSADO_INDEFINIDO`;
-- trabalho atual: somente manutenção documental dos lotes 1 e 2;
+- trabalho permitido: consultar a [decisão de portfólio](../../../08_Coordenacao_Agentes/Prioridades_Estudio.md);
 - track preservada: `Track 02 - Complete Run Evolution`, marco `T02-P09_COMPLETE`;
 - nova track: nenhuma enquanto a pausa nao for encerrada por Fabio.
 
